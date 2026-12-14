@@ -1,0 +1,15 @@
+name: Deploy the demo
+
+on:
+  push:
+    branches: ['demo']
+
+jobs:
+  demo:
+    type: deploy
+    name: Deploy demo
+    environment: production
+    env:
+      EXPO_PUBLIC_DEMO: '1'
+    params:
+      alias: demo

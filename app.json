@@ -1,0 +1,40 @@
+{
+	"expo": {
+		"name": "Coach",
+		"slug": "training-coach",
+		"version": "0.1.0",
+		"orientation": "portrait",
+		"icon": "./assets/icon.png",
+		"userInterfaceStyle": "automatic",
+		"ios": {
+			"supportsTablet": true,
+			"bundleIdentifier": "bg.trainingcoach.app",
+			"infoPlist": {
+				"ITSAppUsesNonExemptEncryption": false
+			}
+		},
+		"web": {
+			"favicon": "./assets/favicon.png",
+			"bundler": "metro",
+			"output": "single"
+		},
+		"plugins": ["expo-router", "expo-font"],
+		"scheme": "trainingcoach",
+		"experiments": {
+			"typedRoutes": true,
+			"reactCompiler": true
+		},
+		"runtimeVersion": {
+			"policy": "appVersion"
+		},
+		"updates": {
+			"url": "https://u.expo.dev/00000000-0000-0000-0000-000000000000"
+		},
+		"owner": "your-expo-account",
+		"extra": {
+			"eas": {
+				"projectId": "00000000-0000-0000-0000-000000000000"
+			}
+		}
+	}
+}

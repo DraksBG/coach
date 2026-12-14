@@ -1,0 +1,14 @@
+name: Update the iPhone app
+
+on:
+  push:
+    branches: ['main']
+
+jobs:
+  update:
+    type: update
+    name: Publish update
+    environment: production
+    params:
+      platform: ios
+      channel: production

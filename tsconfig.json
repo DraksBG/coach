@@ -1,0 +1,20 @@
+{
+	"extends": "expo/tsconfig.base",
+	"compilerOptions": {
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"allowImportingTsExtensions": true,
+		"types": ["node"],
+		"paths": {
+			"@/*": ["./src/*"],
+			"@core/*": ["./supabase/functions/_shared/core/*"]
+		}
+	},
+	"include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"],
+	"exclude": [
+		"node_modules",
+		"supabase/functions/garmin-sync",
+		"supabase/functions/coach",
+		"supabase/functions/_shared/server"
+	]
+}
